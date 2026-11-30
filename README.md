@@ -18,7 +18,7 @@
 
 # 👨‍💻 About Me
 
-I'm **Pranav Desai**, an aspiring **Data Analyst** from **Nashik, India**.
+I'm **Pranav Desai**, an aspiring **Data Analyst** from **Mumbai, India**.
 
 I build end-to-end analytics projects using **Excel, SQL, Power BI, Python, and PostgreSQL** to transform raw data into actionable business insights and support data-driven decision-making.
 
