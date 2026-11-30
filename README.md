@@ -8,7 +8,7 @@
 
 # 👋 Hi, I'm Pranav Desai
 
-### Aspiring Data Analyst from India 🇮🇳
+<!--### Aspiring Data Analyst from India 🇮🇳-->
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Turning+Data+into+Business+Insights;SQL+•+Power+BI+•+Excel+•+Python;Building+Real-world+Analytics+Projects;Open+to+Data+Analyst+Opportunities)](https://git.io/typing-svg)
 
